@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FCF3EA" />
+  <title>قوت - توصيل طلبات | RQMANH SMART SOLUTION</title>
+  <meta name="description" content="قوت - توصيل طلبات: طلبك يوصلك حار مع قوت. حمّل تطبيق قوت على الآيفون أو الأندرويد، واستمتع بتوصيل سريع ومكوّنات طازجة." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- أيقونة الموقع -->
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="قوت - توصيل طلبات" />
+  <meta property="og:description" content="طلبك يوصلك حار مع قوت — توصيل سريع ومكوّنات طازجة. حمّل التطبيق الآن." />
+  <meta property="og:site_name" content="قوت - توصيل طلبات" />
+  <meta property="og:locale" content="ar_SA" />
+  <!-- بعد النشر: استبدلي og:image/twitter:image برابط مطلق (مثل https://<اسم-المستخدم>.github.io/<اسم-المشروع>/assets/og-image.svg) -->
+  <meta property="og:image" content="./assets/og-image.svg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="قوت - توصيل طلبات" />
+  <meta name="twitter:description" content="طلبك يوصلك حار مع قوت — حمّل التطبيق الآن." />
+  <meta name="twitter:image" content="./assets/og-image.svg" />
+
+  <!-- خطوط عربية عصرية (مع font-display: swap) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind للتخطيط السريع -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- مكتبة توليد رموز QR (مجانية عبر CDN موثوق) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.4/build/qrcode.min.js"></script>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+  <!-- ======= حاوية الصفحة: الإطار يمتد مع كامل المحتوى ======= -->
+  <div class="page-shell">
+
+    <!-- ======= الحاوية الخلفية (يُقصّ ما يخرج عن حدودها) ======= -->
+    <div class="bg-layer" aria-hidden="true">
+
+      <!-- توهج صيفي خلف البطل -->
+      <div class="hero-glow"></div>
+
+      <!-- ====== الأيقونات العائمة في الخلفية (برجر، كبسة، قهوة، بيتزا، دراجة) ====== -->
+      <div class="floats hidden lg:block" aria-hidden="true">
+        <!-- برجر علوي يمين -->
+        <svg class="float-icon" style="--t:7.5s; --dl:0s; --r:-12deg; top:112px; right:2.2%; width:56px;" viewBox="0 0 64 64" fill="currentColor">
+          <path d="M8 27C8 16.5 19.5 10 32 10s24 6.5 24 17H8Z"/>
+          <rect x="6" y="30.5" width="52" height="6.5" rx="3.2"/>
+          <rect x="9" y="39.5" width="46" height="6.5" rx="3.2"/>
+          <path d="M10 51c8.5 4.5 35.5 4.5 44 0H10Z"/>
+        </svg>
+        <!-- بيتزا علوية يسار -->
+        <svg class="float-icon green" style="--t:9s; --dl:.6s; --r:10deg; top:78px; left:2.4%; width:54px;" viewBox="0 0 64 64" fill="currentColor">
+          <path d="M6 18q26-9 52 0l-22.5 40a2.5 2.5 0 0 1-3.6 0Z"/>
+          <circle cx="25" cy="24" r="4" fill="#FCF3EA"/>
+          <circle cx="37" cy="38" r="4" fill="#FCF3EA"/>
+        </svg>
+        <!-- كبسة يمين وسط -->
+        <svg class="float-icon" style="--t:8.4s; --dl:1.2s; --r:9deg; top:32%; right:1.6%; width:58px;" viewBox="0 0 64 72" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 36c0 15 9 24 22 24s22-9 22-24"/>
+          <path d="M10 36h44"/>
+          <path d="M14 36c0-9.5 6-16 18-16s18 6.5 18 16H14Z" fill="currentColor" stroke="none"/>
+          <path d="M24 24c-1.6-2.8 1.6-3.6 0-6.5M32 24c-1.6-2.8 1.6-3.6 0-6.5M40 24c-1.6-2.8 1.6-3.6 0-6.5" stroke-width="3.2"/>
+        </svg>
+        <!-- قهوة يسار وسط -->
+        <svg class="float-icon green" style="--t:7.8s; --dl:.5s; --r:-14deg; top:44%; left:2%; width:50px;" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13 24h31v15a11 11 0 0 1-11 11h-9a11 11 0 0 1-11-11V24Z"/>
+          <path d="M45 28h6a7 7 0 0 1 0 14h-7"/>
+          <path d="M22 16c-1.8-2.7 1.8-3.5 0-6.5M33 16c-1.8-2.7 1.8-3.5 0-6.5"/>
+        </svg>
+        <!-- دراجة توصيل أسفل يمين -->
+        <svg class="float-icon" style="--t:8.2s; --dl:1.5s; --r:-8deg; bottom:16%; right:2%; width:78px;" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="19" cy="49" r="9.5"/><circle cx="53" cy="49" r="9.5"/>
+          <path d="M19 49 33 25h15l5 24M33 25 28 49M48 25l-13 24"/>
+          <rect x="6" y="30" width="11" height="8.5" rx="2" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+
+      <!-- ====== الحلزون الكبير الشفاف الدوّار في الخلفية (كما هو) ====== -->
+      <div class="bg-spiral" aria-hidden="true">
+        <svg class="spin" viewBox="0 0 400 400" fill="none">
+          <path id="bgSpiralPath" stroke="#E07A3A" stroke-width="16" stroke-linecap="round" d=""/>
+        </svg>
+      </div>
+
+    </div><!-- /bg-layer -->
+
+    <!-- ====== الإطار ذو الزوايا المقصوصة (يمتد على كامل طول الصفحة) ====== -->
+    <div class="frame-layer" aria-hidden="true">
+      <svg id="frameSvg">
+        <polygon id="triTL" fill="#86C5B5"/>
+        <polygon id="triTR" fill="#86C5B5"/>
+        <polygon id="triBL" fill="#86C5B5"/>
+        <polygon id="triBR" fill="#86C5B5"/>
+        <path id="framePath" fill="none" stroke="#86C5B5" stroke-width="2.2" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <!-- ====== محتوى الصفحة ====== -->
+    <main class="relative z-10 mx-auto w-full max-w-3xl px-[clamp(1.4rem,8vw,3.5rem)] py-[clamp(4rem,10vh,5.6rem)]">
+
+      <!-- الشعار + بخار (البخار ملتصق بالشعار/الأزرار ليتصاعد منهما كما ينبغي) -->
+      <div class="logo-wrap reveal" style="--d:.05s" id="logoWrap">
+        <div class="steam" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="logo-box" aria-hidden="true">
+          <svg viewBox="0 0 120 120" fill="none">
+            <path id="logoSpiralPath" stroke="#E07A3A" stroke-width="13" stroke-linecap="round" d=""/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- العنوان والشركة -->
+      <header class="text-center mt-9">
+        <h1 class="reveal font-black text-[#E07A3A]" style="--d:.16s; font-size:clamp(2rem, 8.4vw, 3.4rem); line-height:1.35;">
+          قوت - توصيل طلبات
+        </h1>
+        <p class="reveal company text-[11px] sm:text-xs font-semibold mt-3.5" style="--d:.28s" lang="en" dir="ltr">
+          RQMANH&nbsp;SMART&nbsp;SOLUTION
+        </p>
+        <div class="reveal ornament" style="--d:.36s">
+          <span class="line"></span>
+          <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2Z"/></svg>
+          <span class="line"></span>
+        </div>
+      </header>
+
+      <!-- عبارات تسويقية بارزة -->
+      <section class="text-center mt-9">
+        <p class="hero-phrase reveal" style="--d:.45s; font-size:clamp(1.5rem, 6vw, 2.4rem);">
+          طلبك يوصلك <span class="hot">حــــار</span> مع قــــوت
+        </p>
+
+        <div class="reveal flex flex-wrap items-center justify-center gap-2.5 mt-6" style="--d:.58s">
+          <span class="chip"><i class="dot"></i>المطبخ.. لباب بيتك.. بكل سرعة</span>
+          <span class="chip"><i class="dot"></i>ساخن.. طازج.. ولذيذ</span>
+          <span class="chip"><i class="dot"></i>مطابخ متنوعة.. بتجربة قوت</span>
+          <span class="chip"><i class="dot"></i>استمتع.. وطبّق مزاجك</span>
+        </div>
+      </section>
+
+      <!-- أزرار التحميل مع بخار فوقهما -->
+      <section class="mt-10 flex flex-col gap-5" role="group" aria-label="تحميل التطبيق">
+        <div class="btn-wrap reveal" style="--d:.68s">
+          <div class="steam small" aria-hidden="true"><span></span><span></span><span></span></div>
+          <a class="dl-btn dl-apple"
+             href="https://apps.apple.com/sa/app/%D9%82%D9%88%D8%AA-%D8%AA%D9%88%D8%B5%D9%8A%D9%84-%D8%B7%D9%84%D8%A8%D8%A7%D8%AA/id6740815271?l=ar"
+             target="_blank" rel="noopener noreferrer">
+            <span class="shine" aria-hidden="true"></span>
+            <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.4 59 124.1 107.2 122.9 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+            <span>حمّل تطبيقنا على الآيفون</span>
+          </a>
+        </div>
+
+        <div class="btn-wrap reveal" style="--d:.8s">
+          <div class="steam small sage" aria-hidden="true"><span></span><span></span><span></span></div>
+          <a class="dl-btn dl-android"
+             href="https://play.google.com/store/apps/details?id=com.psitsa.qoot_customer"
+             target="_blank" rel="noopener noreferrer">
+            <span class="shine" aria-hidden="true"></span>
+            <svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path d="M11 18.5a13 13 0 0 1 11.8-7.5l61.5 26.5a13 13 0 0 1 0 21.6l-61.5 26.5A13 13 0 0 1 11 82.3v-63.8Z"/></svg>
+            <span>حمّل تطبيقنا على الأندرويد</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- شريط عبارات متحرك أسفل الأزرار -->
+      <div class="reveal mt-10" style="--d:.92s">
+        <div class="ticker rounded-full bg-[#78A093] py-2.5 shadow-[0_10px_24px_-12px_rgba(78,115,100,.6)]" aria-label="رسائل">
+          <div class="ticker-track" id="tickerTrack">
+            <span class="tk-item"><i class="t-dot"></i><svg class="t-flame" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M32 6c9 13 17 19 17 30a17 17 0 1 1-34 0C15 25 23 19 32 6Z"/></svg>توصيل سريع</span>
+            <span class="tk-item"><i class="t-dot"></i>طلبك يوصلك حار</span>
+            <span class="tk-item"><i class="t-dot"></i>طازج بكل مرة</span>
+            <span class="tk-item"><i class="t-dot"></i>من المطبخ.. لباب بيتك</span>
+            <span class="tk-item"><i class="t-dot"></i>استمتع بكل وجبة</span>
+            <span class="tk-item"><i class="t-dot"></i>مطابخ متنوعة.. بخدمة قوت</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- شريط مميزات بدون أرقام -->
+      <section class="reveal grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mt-8" style="--d:1.02s" aria-label="مميزات قوت">
+        <div class="feature-card">
+          <span class="stat-ico" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="currentColor"><path d="M34 4 16 36h12l-4 24 20-34H34l2-22Z"/></svg>
+          </span>
+          <p class="feature-label">توصيل سريع</p>
+        </div>
+        <div class="feature-card">
+          <span class="stat-ico" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="currentColor"><path d="M32 6c9 13 17 19 17 30a17 17 0 1 1-34 0C15 25 23 19 32 6Z"/></svg>
+          </span>
+          <p class="feature-label">طلبك يوصلك حار</p>
+        </div>
+        <div class="feature-card">
+          <span class="stat-ico" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 36c0 12 8 19 18 19s18-7 18-19"/>
+              <path d="M14 36h36"/>
+              <path d="M20 36c0-8 5-13 12-13s12 5 12 13H20Z"/>
+            </svg>
+          </span>
+          <p class="feature-label">مطابخ متنوعة</p>
+        </div>
+        <div class="feature-card">
+          <span class="stat-ico" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 10a13 13 0 0 1 13 13c0 9.5-13 29-13 29s-13-19.5-13-29a13 13 0 0 1 13-13Z"/>
+              <path d="M32 27a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11Z"/>
+            </svg>
+          </span>
+          <p class="feature-label">تتبع طلبك</p>
+        </div>
+      </section>
+
+      <!-- قسم رموز QR (شاشات كبيرة) -->
+      <section class="qr-section hidden lg:block reveal mt-10 px-10 py-9" style="--d:1.12s" aria-label="امسح الكود لتحميل التطبيق">
+        <div class="text-center">
+          <div class="inline-flex items-center gap-2.5 text-white">
+            <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true">
+              <path d="M8 22V14a6 6 0 0 1 6-6h8M42 8h8a6 6 0 0 1 6 6v8M56 42v8a6 6 0 0 1-6 6h-8M22 56H14a6 6 0 0 1-6-6v-8"/>
+              <path d="M18 32h28" stroke-width="3"/>
+            </svg>
+            <h2 class="text-2xl font-black">امسح الكود لتحميل التطبيق</h2>
+          </div>
+          <p class="mt-2.5 text-[13px] font-medium text-[#DFF0E8]">امسح الكود بكاميرا هاتفك مباشرةً.. أو اضغط الأزرار بالأعلى للتحميل مباشرةً.</p>
+        </div>
+
+        <div class="mt-8 flex items-center justify-center gap-6 md:gap-9">
+          <figure class="qr-card">
+            <figcaption class="qr-top">
+              <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.4 59 124.1 107.2 122.9 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+              <strong>آيفون</strong>
+            </figcaption>
+            <div class="qr-frame">
+              <span class="qr-corner tr"></span><span class="qr-corner tl"></span>
+              <span class="qr-corner br"></span><span class="qr-corner bl"></span>
+              <span class="qr-laser" aria-hidden="true"></span>
+              <img id="qrApple" alt="كود QR للتحميل على الآيفون" width="148" height="148" />
+            </div>
+            <p class="qr-note" dir="ltr">App Store</p>
+          </figure>
+
+          <svg viewBox="0 0 64 120" class="hidden md:block w-16 h-auto opacity-90" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" aria-hidden="true">
+            <rect x="10" y="6" width="44" height="108" rx="9"/>
+            <rect x="24" y="11" width="16" height="2.6" rx="1.3" stroke-width="2"/>
+            <rect x="19" y="34" width="26" height="34" rx="3" stroke-width="2.4"/>
+            <path d="M23 38h6v6h-6zM31 38h4v4h-4zM24 46h4v4h-4zM34 45h4v5h-4zM24 51h4v4h-4z" stroke="#0B3512" stroke-width="0" fill="#fff"/>
+            <path d="M28 92h8" />
+          </svg>
+
+          <figure class="qr-card">
+            <figcaption class="qr-top">
+              <svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path d="M11 18.5a13 13 0 0 1 11.8-7.5l61.5 26.5a13 13 0 0 1 0 21.6l-61.5 26.5A13 13 0 0 1 11 82.3v-63.8Z"/></svg>
+              <strong>أندرويد</strong>
+            </figcaption>
+            <div class="qr-frame">
+              <span class="qr-corner tr"></span><span class="qr-corner tl"></span>
+              <span class="qr-corner br"></span><span class="qr-corner bl"></span>
+              <span class="qr-laser" aria-hidden="true"></span>
+              <img id="qrAndroid" alt="كود QR للتحميل على الأندرويد" width="148" height="148" />
+            </div>
+            <p class="qr-note" dir="ltr">Google Play</p>
+          </figure>
+        </div>
+      </section>
+
+      <!-- الخط الزخرفي أسفل الصفحة -->
+      <footer class="reveal mt-12" style="--d:1.2s">
+        <div class="footer-line" aria-hidden="true">
+          <span class="line"></span>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2Z"/></svg>
+          <span class="line"></span>
+        </div>
+        <p class="text-center mt-5 text-[12px] font-medium text-[#9C9084]">
+          © 2026 <span class="font-semibold text-[#5C7F71]">RQMANH SMART SOLUTION</span> — قوت.. أحلى توصيل يومي.
+        </p>
+      </footer>
+
+    </main><!-- /محتوى -->
+
+  </div><!-- /حاوية الصفحة -->
+
+  <script src="./script.js"></script>
+</body>
+</html>

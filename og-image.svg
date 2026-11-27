@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" xml:lang="ar" font-family="'Tajawal','Poppins',Tahoma,sans-serif">
+  <!-- خلفية كريمية مع زوايا مقصوصة نعناعية -->
+  <rect width="1200" height="630" fill="#FCF3EA"/>
+  <polygon points="0,0 175,0 0,175" fill="#86C5B5"/>
+  <polygon points="1200,0 1025,0 1200,175" fill="#86C5B5"/>
+  <polygon points="0,630 175,630 0,455" fill="#86C5B5"/>
+  <polygon points="1200,630 1025,630 1200,455" fill="#86C5B5"/>
+  <rect x="38" y="38" width="1124" height="554" rx="34" fill="none" stroke="#86C5B5" stroke-width="3"/>
+
+  <!-- الشعار الحلزوني على مربع أبيض -->
+  <rect x="520" y="72" width="160" height="160" rx="46" fill="#ffffff" stroke="#EFE2D2" stroke-width="3"/>
+  <g transform="translate(600,152) scale(1.3333) translate(-60,-60)">
+    <path d="M61.5 53.2 L69.3 57.2 L69.0 68.5 L56.4 74.7 L42.8 64.9 L45.6 45.3 L65.8 37.4 L85.2 53.5 L80.1 80.5 L51.3 90.2 L26.8 67.7 L34.8 33.1 L71.6 22.2 L101.2 50.8 L90.7 92.9"
+          fill="none" stroke="#E07A3A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- العنوان -->
+  <text x="600" y="345" text-anchor="middle" font-size="76" font-weight="900" fill="#E07A3A" direction="rtl">قوت - توصيل طلبات</text>
+
+  <!-- الشركة -->
+  <text x="600" y="398" text-anchor="middle" font-size="25" letter-spacing="7" font-weight="600" fill="#5C7F71" font-family="'Poppins',Tahoma,sans-serif">RQMANH SMART SOLUTION</text>
+
+  <!-- العبارة التسويقية -->
+  <text x="600" y="468" text-anchor="middle" font-size="40" font-weight="700" fill="#43382C" direction="rtl">طلبك يوصلك حار مع قوت</text>
+
+  <!-- شارة التحميل -->
+  <rect x="430" y="505" width="340" height="56" rx="28" fill="#78A093"/>
+  <text x="600" y="541" text-anchor="middle" font-size="25" font-weight="800" fill="#ffffff" direction="rtl">حمّل التطبيق الآن</text>
+</svg>
